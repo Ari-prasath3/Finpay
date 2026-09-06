@@ -1,0 +1,44 @@
+databaseChangeLog:
+  - changeSet:
+      id: 003-create-initial-admin
+      author: ari
+
+      changes:
+        - insert:
+            tableName: users
+            columns:
+              - column:
+                  name: customer_id
+                  value: ADMIN001
+
+              - column:
+                  name: email
+                  value: admin@finpay.com
+
+              - column:
+                  name: password
+                  value: "$2a$10$n1yyWRJ7odTcGHbPWCbtNu9wxhW7pkjOrV2c7bXQSaiV0eG2/xDzK"
+
+              - column:
+                  name: role
+                  value: ADMIN
+
+              - column:
+                  name: enabled
+                  valueBoolean: true
+
+              - column:
+                  name: account_locked
+                  valueBoolean: false
+
+              - column:
+                  name: failed_attempts
+                  valueNumeric: 0
+
+              - column:
+                  name: created_at
+                  valueDate: CURRENT_TIMESTAMP
+
+              - column:
+                  name: updated_at
+                  valueDate: CURRENT_TIMESTAMP

@@ -1,0 +1,10 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002-create-transaction-sequence
+      author: ari
+
+      changes:
+        - createSequence:
+            sequenceName: transaction_sequence
+            startValue: 1
+            incrementBy: 1

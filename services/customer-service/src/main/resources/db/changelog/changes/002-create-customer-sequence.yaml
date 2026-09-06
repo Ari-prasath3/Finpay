@@ -1,0 +1,12 @@
+databaseChangeLog:
+
+  - changeSet:
+      id: 002-create-customer-sequence
+      author: ari
+
+      changes:
+
+        - createSequence:
+            sequenceName: customer_sequence
+            startValue: 1
+            incrementBy: 1

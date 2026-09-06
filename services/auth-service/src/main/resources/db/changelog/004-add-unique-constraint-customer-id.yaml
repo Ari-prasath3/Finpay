@@ -1,0 +1,10 @@
+databaseChangeLog:
+  - changeSet:
+      id: 004-add-unique-constraint-customer-id
+      author: ari
+
+      changes:
+        - addUniqueConstraint:
+            tableName: users
+            columnNames: customer_id
+            constraintName: uk_users_customer_id

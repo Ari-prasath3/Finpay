@@ -1,0 +1,10 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002-create-account-sequence
+      author: ari
+
+      changes:
+        - createSequence:
+            sequenceName: account_number_seq
+            startValue: 1
+            incrementBy: 1
